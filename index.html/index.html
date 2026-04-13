@@ -3,199 +3,201 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Billiard O'yini</title>
+    <title>Sport Zal Platformasi</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-green-900 min-h-screen flex flex-col items-center justify-center p-4">
+<body class="bg-gray-100 min-h-screen">
     
-    <div class="text-center mb-4">
-        <h1 class="text-3xl font-bold text-white mb-2">🎱 Billiard</h1>
-        <div class="flex gap-6 text-xl text-white">
-            <div class="bg-yellow-600 px-4 py-2 rounded-lg">
-                <span class="text-sm block text-yellow-200">Zalda</span>
-                <span id="yellowScore">0</span>
-            </div>
-            <div class="bg-red-600 px-4 py-2 rounded-lg">
-                <span class="text-sm block text-red-200">Qizil</span>
-                <span id="redScore">0</span>
-            </div>
-            <div class="bg-gray-700 px-4 py-2 rounded-lg">
-                <span class="text-sm block text-gray-300">Jami</span>
-                <span id="totalScore">0</span>
+    <nav class="bg-blue-900 text-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold">⚽ SportZal.uz</h1>
+            <div class="flex gap-6">
+                <a href="#" class="hover:text-blue-300">Bosh sahifa</a>
+                <a href="#" class="hover:text-blue-300">Joylar</a>
+                <a href="#" class="hover:text-blue-300">Bron qilish</a>
+                <a href="#" class="hover:text-blue-300">Bog'lanish</a>
             </div>
         </div>
-    </div>
+    </nav>
 
-    <div class="relative bg-green-700 w-[800px] h-[400px] rounded-xl border-8 border-amber-800 shadow-2xl">
+    <div class="container mx-auto p-6">
         
-        <div class="absolute inset-4 border-4 border-amber-900 rounded-lg"></div>
-        
-        <div class="absolute top-2 left-1/4 w-6 h-6 bg-amber-900 rounded-full shadow-inner"></div>
-        <div class="absolute top-2 right-1/4 w-6 h-6 bg-amber-900 rounded-full shadow-inner"></div>
-        
-        <div class="absolute top-2 left-1/2 -translate-x-1/2 w-6 h-6 bg-amber-900 rounded-full shadow-inner"></div>
-
-        <div class="absolute bottom-2 left-1/4 w-6 h-6 bg-amber-900 rounded-full shadow-inner"></div>
-        <div class="absolute bottom-2 right-1/4 w-6 h-6 bg-amber-900 rounded-full shadow-inner"></div>
-        <div class="absolute bottom-2 left-1/2 -translate-x-1/2 w-6 h-6 bg-amber-900 rounded-full shadow-inner"></div>
-
-        <div id="cue" class="absolute w-48 h-3 bg-amber-300 rounded-full -rotate-90 origin-left hidden">
-            <div class="absolute right-0 w-8 h-3 bg-blue-400 rounded-r-full"></div>
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">Sport zalni bron qiling</h2>
+            <div class="bg-white p-6 rounded-xl shadow-md">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+                    <div>
+                        <label class="block text-gray-600 mb-1">Sport turi</label>
+                        <select class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                            <option>Futbol</option>
+                            <option>Voleybol</option>
+                            <option>Basketbol</option>
+                            <option>Tennis</option>
+                            <option>Boks</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-600 mb-1">Sana</label>
+                        <input type="date" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-600 mb-1">Vaqt</label>
+                        <select class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                            <option>08:00 - 10:00</option>
+                            <option>10:00 - 12:00</option>
+                            <option>12:00 - 14:00</option>
+                            <option>14:00 - 16:00</option>
+                            <option>16:00 - 18:00</option>
+                            <option>18:00 - 20:00</option>
+                            <option>20:00 - 22:00</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 w-full md:w-auto">
+                    Qidirish
+                </button>
+            </div>
         </div>
 
-        <div id="whiteBall" class="absolute w-5 h-5 bg-white rounded-full shadow-lg cursor-pointer"></div>
+        <div class="mb-8">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Mavjud zallar</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="h-40 bg-green-600 flex items-center justify-center text-6xl">🏟️</div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg">Futbol maydonchasi #1</h4>
+                        <p class="text-gray-500 text-sm mb-2">11 vs 11 |_tabiiy yo'nalma</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">150.000 so'm</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="h-40 bg-orange-500 flex items-center justify-center text-6xl">🏐</div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg">Voleybol zal</h4>
+                        <p class="text-gray-500 text-sm mb-2">6 vs 6 |_yopiq zal</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">80.000 so'm</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="h-40 bg-orange-700 flex items-center justify-center text-6xl">🏀</div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg">Basketbol zal</h4>
+                        <p class="text-gray-500 text-sm mb-2">5 vs 5 |_parquet pol</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">100.000 so'm</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="h-40 bg-blue-600 flex items-center justify-center text-6xl">🎾</div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg">Tennis kort</h4>
+                        <p class="text-gray-500 text-sm mb-2">1 vs 1 |_qattiq sath</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">60.000 so'm</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="h-40 bg-gray-700 flex items-center justify-center text-6xl">🥊</div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg">Boks zal</h4>
+                        <p class="text-gray-500 text-sm mb-2">shaxsiy |_maxsus jihozlar</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">50.000 so'm</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                    <div class="h-40 bg-purple-600 flex items-center justify-center text-6xl">🏋️</div>
+                    <div class="p-4">
+                        <h4 class="font-bold text-lg">Sport zal</h4>
+                        <p class="text-gray-500 text-sm mb-2">jihozlar mavjud</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-blue-600">40.000 so'm</span>
+                            <button class="bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">Bron</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="mb-8">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">Kunlik tadbirlar</h3>
+            <div class="bg-white rounded-xl shadow-md overflow-hidden">
+                <table class="w-full">
+                    <thead class="bg-gray-100">
+                        <tr>
+                            <th class="p-3 text-left">Tadbir</th>
+                            <th class="p-3 text-left">Vaqt</th>
+                            <th class="p-3 text-left">Zal</th>
+                            <th class="p-3 text-left">Holat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-t">
+                            <td class="p-3">Futbol turniri</td>
+                            <td class="p-3">10:00 - 14:00</td>
+                            <td class="p-3">Maydoncha #1</td>
+                            <td class="p-3"><span class="bg-yellow-100 text-yellow-700 px-2 py-1 rounded text-sm">Kutilmoqda</span></td>
+                        </tr>
+                        <tr class="border-t bg-gray-50">
+                            <td class="p-3">Voleybol musobaqasi</td>
+                            <td class="p-3">15:00 - 18:00</td>
+                            <td class="p-3">Zal A</td>
+                            <td class="p-3"><span class="bg-green-100 text-green-700 px-2 py-1 rounded text-sm">Ro'yxatga ol</span></td>
+                        </tr>
+                        <tr class="border-t">
+                            <td class="p-3">Basketbol finali</td>
+                            <td class="p-3">19:00 - 21:00</td>
+                            <td class="p-3">Zal B</td>
+                            <td class="p-3"><span class="bg-red-100 text-red-700 px-2 py-1 rounded text-sm">To'la</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="bg-gradient-to-r from-blue-600 to-blue-800 rounded-xl p-6 text-white">
+                <h3 class="text-xl font-bold mb-2">A'zo bo'ling</h3>
+                <p class="mb-4">Oylik a'zolik orqali barcha zalarga cheksiz kirish</p>
+                <button class="bg-white text-blue-600 px-6 py-2 rounded-lg font-bold hover:bg-gray-100">
+                    Batafsil
+                </button>
+            </div>
+            <div class="bg-gradient-to-r from-green-600 to-green-800 rounded-xl p-6 text-white">
+                <h3 class="text-xl font-bold mb-2">Trener yollash</h3>
+                <p class="mb-4">Professional murabbiylardan dars oling</p>
+                <button class="bg-white text-green-600 px-6 py-2 rounded-lg font-bold hover:bg-gray-100">
+                    Batafsil
+                </button>
+            </div>
+        </div>
+
     </div>
 
-    <div class="mt-4 text-gray-300 text-center text-sm">
-        <p> Sichqoncha bilan chertib kuch soling va to'pni bosing</p>
-    </div>
+    <footer class="bg-gray-800 text-gray-400 p-6 mt-8">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2026 SportZal.uz - Barcha huquqlar himoyalangan</p>
+        </div>
+    </footer>
 
-    <script>
-        const table = document.querySelector('.bg-green-700');
-        const whiteBall = document.getElementById('whiteBall');
-        const cue = document.getElementById('cue');
-        const yellowScoreEl = document.getElementById('yellowScore');
-        const redScoreEl = document.getElementById('redScore');
-        const totalScoreEl = document.getElementById('totalScore');
-
-        let ballX = 400, ballY = 200;
-        let velX = 0, velY = 0;
-        let isDragging = false;
-        let yellowScore = 0, redScore = 0;
-
-        const balls = [];
-        const colors = ['#FFD700', '#EF4444', '#1D4ED8', '#7C3AED', '#059669', '#DC2626', '#B91C1C', '#1E3A8A'];
-        
-        for (let i = 0; i < 15; i++) {
-            let row = Math.floor(i / 5);
-            let col = i % 5;
-            let x = 550 + col * 20 + row * 10;
-            let y = 180 + col * 20 + row * 10 - row * 25;
-            if (row > 2) { x = 550 + (i - 10) * 20; y = 200; }
-            
-            balls.push({
-                x: x, y: y, vx: 0, vy: 0, color: colors[i % colors.length], 
-                element: null, active: true
-            });
-        }
-
-        balls.forEach((ball, i) => {
-            const el = document.createElement('div');
-            el.className = 'absolute w-5 h-5 rounded-full shadow-lg';
-            el.style.backgroundColor = ball.color;
-            el.style.left = ball.x + 'px';
-            el.style.top = ball.y + 'px';
-            if (i === 0) {
-                el.style.background = 'radial-gradient(circle at 30% 30%, white 0%, #ccc 50%, #888 100%)';
-            }
-            table.appendChild(el);
-            ball.element = el;
-        });
-
-        const friction = 0.985;
-        const tableLeft = 30, tableRight = 770, tableTop = 30, tableBottom = 370;
-
-        function update() {
-            ballX += velX;
-            ballY += velY;
-            velX *= friction;
-            velY *= friction;
-
-            if (Math.abs(velX) < 0.1) velX = 0;
-            if (Math.abs(velY) < 0.1) velY = 0;
-
-            if (ballY <= tableTop) { ballY = tableTop; velY *= -0.8; }
-            if (ballY >= tableBottom) { ballY = tableBottom; velY *= -0.8; }
-            if (ballX <= tableLeft) { ballX = tableLeft; velX *= -0.8; }
-            if (ballX >= tableRight) { ballX = tableRight; velX *= -0.8; }
-
-            balls.forEach((ball, i) => {
-                if (!ball.active) return;
-                ball.x += ball.vx;
-                ball.y += ball.vy;
-                ball.vx *= friction;
-                ball.vy *= friction;
-
-                if (ball.y <= tableTop) { ball.y = tableTop; ball.vy *= -0.8; }
-                if (ball.y >= tableBottom) { ball.y = tableBottom; ball.vy *= -0.8; }
-                if (ball.x <= tableLeft) { ball.x = tableLeft; ball.vx *= -0.8; }
-                if (ball.x >= tableRight) { ball.x = tableRight; ball.vx *= -0.8; }
-
-                const dx = ball.x - ballX;
-                const dy = ball.y - ballY;
-                const dist = Math.sqrt(dx * dx + dy * dy);
-
-                if (dist < 18 && (Math.abs(velX) > 0.5 || Math.abs(velY) > 0.5 || Math.abs(ball.vx) > 0.5 || Math.abs(ball.vy) > 0.5)) {
-                    const angle = Math.atan2(dy, dx);
-                    const speed = Math.sqrt(ball.vx * ball.vx + ball.vy * ball.vy);
-                    
-                    const tempVx = ball.vx;
-                    const tempVy = ball.vy;
-                    ball.vx = velX;
-                    ball.vy = velY;
-                    velX = tempVx * 0.8;
-                    velY = tempVy * 0.8;
-
-                    ball.x = ballX + Math.cos(angle) * 18;
-                    ball.y = ballY + Math.sin(angle) * 18;
-                }
-
-                ball.element.style.left = ball.x + 'px';
-                ball.element.style.top = ball.y + 'px';
-            });
-
-            whiteBall.style.left = ballX + 'px';
-            whiteBall.style.top = ballY + 'px';
-
-            requestAnimationFrame(update);
-        }
-
-        table.addEventListener('mousedown', e => {
-            const rect = table.getBoundingClientRect();
-            const mouseX = e.clientX - rect.left;
-            const mouseY = e.clientY - rect.top;
-
-            const dx = mouseX - ballX;
-            const dy = mouseY - ballY;
-            const dist = Math.sqrt(dx * dx + dy * dy);
-
-            if (dist < 50) {
-                isDragging = true;
-                cue.style.display = 'block';
-            }
-        });
-
-        document.addEventListener('mousemove', e => {
-            if (!isDragging) return;
-            const rect = table.getBoundingClientRect();
-            const mouseX = e.clientX - rect.left;
-            const mouseY = e.clientY - rect.top;
-
-            const angle = Math.atan2(mouseY - ballY, mouseX - ballX);
-            cue.style.left = ballX + 'px';
-            cue.style.top = ballY + 'px';
-            cue.style.transform = `rotate(${angle + Math.PI/2}rad)`;
-        });
-
-        document.addEventListener('mouseup', e => {
-            if (!isDragging) return;
-            const rect = table.getBoundingClientRect();
-            const mouseX = e.clientX - rect.left;
-            const mouseY = e.clientY - rect.top;
-
-            const dx = ballX - mouseX;
-            const dy = ballY - mouseY;
-            const power = Math.min(Math.sqrt(dx * dx + dy * dy) * 0.15, 15);
-
-            const angle = Math.atan2(dy, dx);
-            velX = Math.cos(angle) * power;
-            velY = Math.sin(angle) * power;
-
-            isDragging = false;
-            cue.style.display = 'none';
-        });
-
-        update();
-    </script>
 </body>
 </html>
